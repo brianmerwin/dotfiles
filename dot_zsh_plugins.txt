@@ -1,4 +1,4 @@
- list of zsh plugins to be managed via antitode
+# list of zsh plugins to be managed via antidote
 
 # Enable oh-my-zsh plugins - must be first
 getantidote/use-omz
